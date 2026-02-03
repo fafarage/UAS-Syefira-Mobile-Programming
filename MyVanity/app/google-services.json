@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "181372895626",
+    "project_id": "myvanity-fe62d",
+    "storage_bucket": "myvanity-fe62d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181372895626:android:4a50dc5e48e47a84fec873",
+        "android_client_info": {
+          "package_name": "com.app.myvanity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGq3uDl3EdylOUJ1D9Hu9cUnWTizU19sU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
